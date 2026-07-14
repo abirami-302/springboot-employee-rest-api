@@ -1,4 +1,4 @@
-# Employee Management- Spring Boot
+# Employee Management - Spring Boot
 
 A simple RESTful API built with **Spring Boot** that performs CRUD (Create, Read, Update, Delete) operations for managing employee records.
 
