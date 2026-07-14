@@ -28,24 +28,6 @@ This project is designed to demonstrate the fundamentals of REST APIs, Spring Bo
 
 ---
 
-## Project Structure
-
-```
-src
- ├── controller
- │      EmployeeController.java
- │
- ├── entity
- │      Employee.java
- │
- ├── service
- │      EmployeeService.java
- │
- └── EmployeeSpringApplication.java
-```
-
----
-
 ## Employee Model
 
 ```java
@@ -75,6 +57,7 @@ LocalDate joinDate
 
 ```json
 {
+    "id": 1,
     "name": "Abirami",
     "email": "abirami@gmail.com",
     "department": "Software Development",
